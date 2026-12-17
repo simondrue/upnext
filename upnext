@@ -1,0 +1,4 @@
+#!/bin/bash
+# upnext: your current and next meeting in the menu bar. See upnext.py for the commands.
+HERE="$(cd "$(dirname "$0")" && pwd -P)"
+exec "$HERE/.venv/bin/python" -B "$HERE/upnext.py" "$@"

@@ -1,0 +1,9 @@
+[project]
+name = "upnext"
+version = "0.1.0"
+description = "Your current and next meeting in the Mac menu bar"
+requires-python = ">=3.11"
+dependencies = ["icalendar", "recurring-ical-events"]
+
+[tool.uv]
+package = false
